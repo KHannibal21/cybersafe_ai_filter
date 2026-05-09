@@ -1,0 +1,55 @@
+{
+  "expo": {
+    "name": "CyberSafe AI Filter",
+    "slug": "cybersafe_ai_filter",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/images/cybersafe-ai-filter_icon.png",
+    "scheme": "cybersafeaifilter",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": true,
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#E6F4FE",
+        "foregroundImage": "./assets/images/cybersafe-ai-filter_icon.png",
+        "backgroundImage": "./assets/images/cybersafe-ai-filter_icon.png",
+        "monochromeImage": "./assets/images/cybersafe-ai-filter_icon.png"
+      },
+      "edgeToEdgeEnabled": true,
+      "predictiveBackGestureEnabled": false,
+      "package": "com.khannibal.cybersafe_ai_filter"
+    },
+    "web": {
+      "output": "static",
+      "favicon": "./assets/images/cybersafe-ai-filter_icon.png"
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-splash-screen",
+        {
+          "image": "./assets/images/cybersafe-ai-filter_icon.png",
+          "imageWidth": 200,
+          "resizeMode": "contain",
+          "backgroundColor": "#ffffff",
+          "dark": {
+            "backgroundColor": "#000000"
+          }
+        }
+      ]
+    ],
+    "experiments": {
+      "typedRoutes": true,
+      "reactCompiler": true
+    },
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "0209810b-92ec-4512-bae7-c96bc684b225"
+      }
+    }
+  }
+}
